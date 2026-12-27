@@ -1,0 +1,61 @@
+CRT Resources License
+All Rights Reserved
+
+Copyright (c) 2026 SockyWocky and the contributing artists
+
+This license covers everything in this repository, including the banners, text
+banners, other images, manifests and title themes (the "Resources"). Each
+artwork belongs to its artist. Artists are named in banners/index.json and
+text_banners/index.json. The Creative: Re-Tabbed mod has its own, separate
+license, and its permissions do not extend to the Resources except as stated
+below.
+
+1. NO USE WITHOUT PERMISSION
+
+   Unless section 2 allows it, you may not do any of the following with the
+   Resources, in whole or in part, without prior written permission:
+
+   (a) copy, download, extract, re-upload, mirror or redistribute them;
+   (b) use them in another mod, resource pack, modpack, game, website or
+       other project, whether free or paid;
+   (c) edit, recolor, trace or make derivative works from them;
+   (d) sell them or use them commercially;
+   (e) claim them as your own or remove credit;
+   (f) use them to train, fine-tune or evaluate machine learning models, or
+       include them in a dataset.
+
+   Giving credit does not replace permission.
+
+2. WHAT IS ALLOWED
+
+   (a) Official copies of Creative: Re-Tabbed and Create: Addon Organizer may
+       download, cache and display the Resources during normal use, and
+       players may use them inside those mods.
+   (b) You may make, publish and monetize videos, livestreams and screenshots
+       that show the Resources in use inside those mods.
+   (c) You may fork this repository and edit your fork only to prepare a
+       contribution to the official repository.
+   (d) You may view and fork this repository on GitHub as GitHub's Terms of
+       Service require for public repositories.
+
+3. CONTRIBUTIONS
+
+   By submitting a contribution, you confirm that you made it or have the
+   right to submit it. You keep ownership of your work. You grant SockyWocky a
+   perpetual, irrevocable, worldwide, royalty-free right to use, modify and
+   distribute it as part of the Resources, Creative: Re-Tabbed, Create: Addon
+   Organizer and their promotion.
+
+4. ASKING FOR PERMISSION
+
+   Open an issue on this repository or ask SockyWocky on Discord:
+   https://discord.gg/WgYePqcRTk
+   Permission counts only if it is given in writing by SockyWocky or by the
+   artist who owns the artwork.
+
+THE RESOURCES ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE RESOURCES OR THEIR USE.

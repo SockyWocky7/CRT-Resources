@@ -1,0 +1,21 @@
+name: Validate banner manifest
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate banners/index.json
+        run: python3 .github/scripts/validate_banners.py
+      - name: Check the other JSON files parse
+        run: |
+          for f in banners/pools.json text_banners/index.json title_themes.json; do
+            python3 -m json.tool "$f" > /dev/null
+          done
