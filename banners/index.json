@@ -186,5 +186,15 @@
       { "file": "ratatouille1.png", "v": 1, "mod": "ratatouille" },
       { "file": "confectionery1.png", "v": 1, "mod": "create_confectionery" }
     ]
+  },
+  {
+    "name": "brightbites",
+    "color": "#4A00D6",
+    "banners": [
+      { "file": "taczmarksman1.png", "v": 1, "mod": "tacz", "tabs": ["tacz:dmr"] },
+      { "file": "taczsniper1.png", "v": 1, "mod": "tacz", "tabs": ["tacz:sniper"] },
+      { "file": "taczlmg1.png", "v": 1, "mod": "tacz", "tabs": ["tacz:mg"] },
+      { "file": "taczrifle1.png", "v": 1, "mod": "tacz", "tabs": ["tacz:rifle"] }
+    ]
   }
 ]
